@@ -1,0 +1,248 @@
+/* PPDB Page Specific Styles */
+
+body { /* Added for debugging */
+    background-color: #f0f8ff !important; /* AliceBlue for clear visibility */
+}
+
+:root {
+    --ppdb-primary-color: #0056b3; /* A calm, official blue */
+    --ppdb-secondary-color: #f8f9fa; /* Light grey for backgrounds */
+    --ppdb-text-color: #333;
+    --ppdb-heading-color: #2c3e50;
+    --ppdb-border-color: #dee2e6;
+    --ppdb-card-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.ppdb-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    color: var(--ppdb-text-color);
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ppdb-container section {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--ppdb-border-color);
+}
+
+.ppdb-container section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.ppdb-header {
+    text-align: center;
+    border-bottom: 2px solid var(--ppdb-primary-color);
+}
+
+.ppdb-header h1 {
+    font-size: 2.2em;
+    color: var(--ppdb-heading-color);
+    margin-bottom: 5px;
+}
+
+.ppdb-header h2 {
+    font-size: 1.4em;
+    font-weight: 500;
+    color: var(--ppdb-primary-color);
+}
+
+h2 {
+    font-size: 1.8em;
+    color: var(--ppdb-heading-color);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--ppdb-border-color);
+}
+
+p, li {
+    font-size: 1em;
+    line-height: 1.8;
+}
+
+/* Schedule Section */
+.schedule-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--ppdb-secondary-color);
+    border: 1px solid var(--ppdb-border-color);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ppdb-card-shadow);
+}
+
+.card-icon {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.card-content h3 {
+    font-size: 1.1em;
+    color: var(--ppdb-primary-color);
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    font-size: 1em;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Requirements Section */
+.ppdb-requirements ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.ppdb-requirements li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+}
+
+.icon-check {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+    margin-right: 15px;
+    font-style: normal;
+}
+.icon-check:before {
+    content: '✓';
+}
+
+p.note {
+    background-color: var(--ppdb-secondary-color);
+    border-left: 4px solid var(--ppdb-primary-color);
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+/* Flow Section */
+.flow-steps {
+    list-style: none;
+    padding-left: 0;
+    counter-reset: flow-counter;
+}
+
+.flow-steps li {
+    position: relative;
+    padding: 15px 15px 15px 60px;
+    margin-bottom: 15px;
+    background: var(--ppdb-secondary-color);
+    border-radius: 5px;
+    border-left: 4px solid var(--ppdb-primary-color);
+}
+
+.flow-steps li span {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: var(--ppdb-primary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+
+/* Action Button Section */
+.ppdb-action {
+    text-align: center;
+}
+
+.btn-register {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+.btn-register:hover {
+    background-color: #218838;
+}
+
+.icon-form:before {
+    content: '📄';
+    margin-right: 10px;
+}
+
+
+/* Contact Section */
+.contact-persons p {
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.icon-phone:before {
+    content: '📞';
+    margin-right: 10px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .ppdb-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .ppdb-header h1 {
+        font-size: 1.8em;
+    }
+
+    .ppdb-header h2 {
+        font-size: 1.2em;
+    }
+
+    h2 {
+        font-size: 1.6em;
+    }
+
+    .schedule-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .flow-steps li {
+        padding: 15px 15px 15px 50px;
+    }
+    .flow-steps li span {
+        width: 35px;
+        height: 35px;
+        font-size: 1em;
+        left: 5px;
+    }
+}
